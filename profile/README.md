@@ -10,7 +10,7 @@ The following repositories contain the reducible configurations, discharging rul
 
 + [reducibility_checker](https://github.com/edge-coloring/reducibility_checker): Contains the program for checking reducibility. Note that this repository is hosted outside this organization because we use the common algorithm with previous works.
 
-+ [lean4](https://github.com/near-linear-4ct/reducibility_checker): **(NEW)** Contains a formal proof of the near-linear time four-coloring algorithm in Lean 4
++ [lean4](https://github.com/near-linear-4ct/lean4): **(NEW)** Contains a formal proof of the near-linear time four-coloring algorithm in Lean 4
 
 ## Reproducibility of our work
 
